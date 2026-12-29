@@ -1,0 +1,13 @@
+# Бэкапы и кэш Python
+_backup/
+__pycache__/
+*.pyc
+
+# Черновики
+rd_*.py
+
+# Сборка и производные от ресурсов игры (не распространять; см. NOTICE.md)
+/payload/
+/tex3d/
+/launcher/frame.png
+/launcher/frame_preview.png
